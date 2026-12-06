@@ -38,3 +38,4 @@ Completar nombres, ficha, fecha e información del aprendiz antes de entregar.
 - **CDN de JavaScript:** https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js
 
 Los enlaces CDN del código HTML apuntan directamente a los archivos CSS y JavaScript alojados en jsDelivr. El navegador carga esos recursos para aplicar Bootstrap al sitio. Para consultar instrucciones y ejemplos, utiliza la documentación oficial.
+cambio realizados desde endry
