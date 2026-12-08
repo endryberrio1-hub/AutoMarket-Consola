@@ -1,5 +1,4 @@
-/* AutoMarket - interacciones del prototipo académico.
-   IMPORTANTE: localStorage y contraseñas en texto plano NO son seguros para producción. */
+
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.current-year').forEach(el => el.textContent = new Date().getFullYear());
 
