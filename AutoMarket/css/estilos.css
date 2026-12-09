@@ -1,0 +1,331 @@
+/* AutoMarket - estilos personalizados. Bootstrap 5 complementa, no reemplaza, este archivo. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root
+{
+    --ink:#101820;
+    --red:#d92332;
+    --paper:#f4f5f7;
+    --muted:#68727d;
+    --line:#e5e8ec
+}
+*
+{
+    box-sizing:border-box
+}
+body
+{
+    font-family:'DM Sans',sans-serif;
+    color:var(--ink);
+    background:#fff
+}
+h1,h2,h3,.navbar-brand
+{
+    font-family:'Manrope',sans-serif;
+    letter-spacing:-.035em
+}
+.navbar-automarket
+{
+    background:var(--ink);
+    padding:1rem 0;
+    box-shadow:0 5px 24px #10182020
+}
+.navbar-brand
+{
+    font-size:1.35rem
+}
+.brand-mark
+{
+    display:inline-grid;
+    place-items:center;
+    background:var(--red);
+    width:31px;
+    height:31px;
+    border-radius:9px;
+    margin-right:.35rem
+}
+.nav-link
+{
+    color:#d9dee3!important;
+    font-weight:500
+}
+.nav-link:hover,.nav-link.active
+{
+    color:#fff!important
+}
+.btn-brand
+{
+    background:var(--red);
+    border:1px solid var(--red);
+    color:#fff;
+    font-weight:700;
+    padding:.75rem 1.2rem;
+    border-radius:8px
+}
+.btn-brand:hover,.btn-brand:focus
+{
+    background:#b91e2b;
+    border-color:#b91e2b;
+    color:#fff
+}
+.hero
+{
+    min-height:590px;
+    display:flex;
+    align-items:center;
+    color:#fff;
+    background:linear-gradient(90deg,rgba(10,17,24,.91),rgba(10,17,24,.55) 52%,rgba(10,17,24,.12)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=90') center/cover
+}
+.hero-content
+{
+    padding-top:5rem;
+    padding-bottom:5rem
+}
+.hero h1
+{
+    font-size:clamp(3rem,7vw,5.8rem);
+    font-weight:800;
+    line-height:1.02;
+    margin:1.1rem 0
+}
+.hero h1 span
+{
+    color:#ff5360
+}
+.hero p
+{
+    max-width:570px;
+    color:#e0e4e8;
+    font-size:1.12rem;
+    line-height:1.8;
+    margin-bottom:2rem
+}
+.eyebrow
+{
+    font-size:.72rem;
+    font-weight:800;
+    letter-spacing:.16em;
+    color:#dce1e6
+}
+.text-brand
+{
+    color:var(--red)!important
+}
+.section-space
+{
+    padding:5rem 0
+}
+.section-heading
+{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:1rem;
+    margin-bottom:2rem
+}
+.section-heading h2,.page-hero h1
+{
+    font-size:clamp(2rem,4vw,3.2rem);
+    font-weight:800;
+    margin:.5rem 0
+}
+.text-link
+{
+    color:var(--red);
+    font-weight:700;
+    text-decoration:none
+}
+.text-link:hover
+{
+    text-decoration:underline;
+    color:#a91825
+}
+.vehicle-card
+{
+    border:1px solid var(--line);
+    border-radius:15px;
+    overflow:hidden;
+    background:#fff;
+    transition:transform .25s,box-shadow .25s
+}
+.vehicle-card:hover
+{
+    transform:translateY(-5px);
+    box-shadow:0 18px 45px #10182015
+}
+.vehicle-card img
+{
+    width:100%;
+    height:220px;
+    object-fit:cover
+}
+.vehicle-tag
+{
+    display:inline-block;
+    background:#fff0f1;
+    color:var(--red);
+    font-size:.72rem;
+    font-weight:800;
+    padding:.35rem .65rem;
+    border-radius:5px
+}
+.muted
+{
+    color:var(--muted)
+}
+.vehicle-price
+{
+    font-weight:800;
+    font-size:1.05rem
+}
+.benefits-band
+{
+    background:var(--paper);
+    padding:3.5rem 0
+}
+.benefit span
+{
+    color:var(--red);
+    font-weight:800;
+    font-size:.8rem
+}
+.benefit h3
+{
+    font-size:1.25rem;
+    margin:.7rem 0
+}
+.benefit p
+{
+    color:var(--muted);
+    margin:0
+}
+.cta-panel
+{
+    background:var(--red);
+    color:#fff;
+    border-radius:18px;
+    padding:3rem;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:2rem
+}
+.cta-panel h2
+{
+    font-weight:800;
+    font-size:clamp(1.8rem,4vw,2.7rem);
+    margin:.6rem 0
+}
+.cta-panel p
+{
+    color:#ffe5e7
+}
+.site-footer
+{
+    background:var(--ink);
+    color:#cbd1d7;
+    padding:1.5rem 0;
+    font-size:.88rem
+}
+.page-hero
+{
+    background:linear-gradient(115deg,#101820,#263746);
+    color:#fff;
+    padding:5rem 0
+}
+.page-hero p
+{
+    color:#d0d7dd;
+    max-width:650px;
+    font-size:1.08rem
+}
+.info-card,.form-panel
+{
+    border:1px solid var(--line);
+    border-radius:15px;
+    padding:2rem;
+    background:#fff;
+    box-shadow:0 10px 35px #10182008
+}
+.info-card h3
+{
+    font-size:1.4rem;
+    margin:1rem 0
+}
+.info-card p
+{
+    color:var(--muted);
+    line-height:1.75
+}
+.form-control,.form-select
+{
+    padding:.75rem .9rem;
+    border-color:#dce1e6;
+    border-radius:8px
+}
+.form-control:focus,.form-select:focus
+{
+    border-color:var(--red);
+    box-shadow:0 0 0 .2rem #d9233220
+}
+.form-label
+{
+    font-weight:700;
+    font-size:.9rem
+}
+.contact-detail
+{
+    display:flex;
+    flex-direction:column;
+    border-bottom:1px solid var(--line);
+    padding:1rem 0
+}
+.contact-detail span
+{
+    color:var(--muted)
+}
+.modal-content
+{
+    border:0;
+    border-radius:16px;
+    padding:.6rem
+}
+.modal-header,.modal-body
+{
+    padding:1.25rem 1.5rem
+}
+.table thead th
+{
+    font-size:.85rem;
+    white-space:nowrap
+}
+.table td
+{
+    padding:1rem .75rem
+}
+@media(max-width:767px)
+{
+    .hero
+    {
+        min-height:570px;
+        background-position:60% center
+    }
+    .section-space
+    {
+        padding:3.5rem 0
+    }
+    .section-heading
+    {
+        align-items:start;
+        flex-direction:column
+    }
+    .cta-panel
+    {
+        padding:2rem;
+        align-items:start;
+        flex-direction:column
+    }
+    .vehicle-card img
+    {
+        height:200px
+    }
+}
