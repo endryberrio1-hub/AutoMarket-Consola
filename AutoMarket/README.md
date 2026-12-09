@@ -28,7 +28,7 @@ Proyecto académico de sitio web para una concesionaria de automóviles nuevos y
 La autenticación usa `localStorage` y `sessionStorage` solo para demostrar interacciones del frontend. No almacenes datos personales reales ni contraseñas reales. Un sistema de producción requiere backend, base de datos, contraseñas con hash y controles de seguridad. Los vehículos y sus datos son ilustrativos. Reemplaza la tabla de `panel.html` con el listado exacto entregado por el instructor.
 
 ## Autoría
-Completar nombres, ficha, fecha e información del aprendiz antes de entregar.
+endry berrio, 3606083, 06/12/26
 
 ## Bootstrap 5.3.3: documentación y CDN
 
